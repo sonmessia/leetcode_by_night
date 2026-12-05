@@ -286,6 +286,7 @@ pub mod remove_methods_from_project;
 pub mod remove_outermost_parentheses;
 pub mod removing_minimum_and_maximum_from_array;
 pub mod replace_non_coprime_numbers_in_array;
+pub mod resulting_string_after_adjacent_removals;
 pub mod reverse_bits;
 pub mod reverse_degree_of_a_string;
 pub mod reverse_substrings_between_each_pair_of_parentheses;
