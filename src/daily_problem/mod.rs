@@ -348,6 +348,7 @@ pub mod two_furthest_houses_with_different_colors;
 pub mod ugly_number_iii;
 pub mod unique_3_digit_even_numbers;
 pub mod unique_length_3_palindromic_subsequences;
+pub mod valid_arrangement_of_pairs;
 pub mod valid_parentheses;
 pub mod valid_parentheses_string;
 pub mod valid_sudoku;
