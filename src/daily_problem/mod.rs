@@ -156,6 +156,7 @@ pub mod lexicographically_smallest_string_after_applying_operations;
 pub mod longest_balanced_string_i;
 pub mod longest_balanced_string_ii;
 pub mod longest_balanced_subarray_i;
+pub mod longest_non_decreasing_subarray_after_replacing_at_most_one_element;
 pub mod longest_strictly_increasing_or_strictly_decreasing_subarray;
 pub mod longest_subsequence_with_non_zero_bitwise_xor;
 pub mod magic_squares_in_grid;
