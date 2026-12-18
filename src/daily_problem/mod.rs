@@ -153,6 +153,7 @@ pub mod left_and_right_sum_differences;
 pub mod length_of_longest_subarray_with_at_most_k_frequency;
 pub mod lexicographically_smallest_permutation_greater_than_target;
 pub mod lexicographically_smallest_string_after_applying_operations;
+pub mod longest_arithmetic_sequence_after_changing_at_most_one_element;
 pub mod longest_balanced_string_i;
 pub mod longest_balanced_string_ii;
 pub mod longest_balanced_subarray_i;
