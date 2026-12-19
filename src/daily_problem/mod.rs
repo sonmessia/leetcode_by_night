@@ -23,6 +23,7 @@ pub mod check_if_array_is_good;
 pub mod check_if_array_is_sorted_and_rotated;
 pub mod check_if_binary_string_has_at_most_one_segment_of_ones;
 pub mod check_if_digits_are_equal_in_string_after_operations_i;
+pub mod check_if_string_is_a_prefix_of_array;
 pub mod check_if_strings_can_be_made_equal_with_operations_i;
 pub mod check_if_strings_can_be_made_equal_with_operations_ii;
 pub mod check_if_there_is_a_valid_parentheses_string_path;
