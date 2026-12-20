@@ -343,6 +343,7 @@ pub mod sum_game;
 pub mod sum_of_distances;
 pub mod sum_of_gcd_of_formed_pairs;
 pub mod sum_of_root_to_leaf_binary_numbers;
+pub mod sum_of_subarray_ranges;
 pub mod swim_in_rising_water;
 pub mod the_k_th_lexicographical_string_of_all_happy_strings_of_length_n;
 pub mod the_two_sneaky_numbers_of_digitville;
